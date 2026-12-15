@@ -1,0 +1,14 @@
+{
+  "name": "github-jenkins-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node app.js",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@level-ci/a11y-playwright": "^0.2.0",
+    "@level-ci/cli": "^0.1.13",
+    "@playwright/test": "^1.49.1"
+  }
+}

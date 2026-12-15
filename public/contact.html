@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact</title>
+    <link rel="stylesheet" href="/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">Maple Street Books</a>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/events.html">Events</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <button type="button" class="icon-button">
+        <img src="/images/search.svg">
+      </button>
+    </header>
+
+    <main>
+      <h1>Hold a book</h1>
+      <p class="hint">Fields with a red border are required.</p>
+
+      <form action="/contact.html" method="get">
+        <input id="email" class="required" name="name" placeholder="Name">
+        <input id="email" class="required" name="email" type="email" placeholder="Email">
+        <select name="topic">
+          <option>Choose a topic</option>
+          <option>Hold a book</option>
+          <option>Event signup</option>
+          <option>Shop hours</option>
+        </select>
+        <button type="submit" class="icon-button">
+          <img src="/images/search.svg">
+        </button>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <a class="icon-link" href="https://example.com/maple-street-books">
+        <img src="/images/social.svg">
+      </a>
+      <p>12 Maple Street · Tuesday to Sunday</p>
+    </footer>
+  </body>
+</html>

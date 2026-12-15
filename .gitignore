@@ -1,0 +1,5 @@
+node_modules/
+level-ci-reports/
+playwright-report/
+test-results/
+blob-report/
